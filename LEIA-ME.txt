@@ -1,0 +1,9 @@
+CROISSANLUÇÕES — site oficial, versão revisada
+
+1. Extraia todos os arquivos mantendo as pastas. Abra index.html no navegador.
+2. Para ativar o botão real de WhatsApp, edite assets/config.js e informe o número comercial (55 + DDD + número). Não coloque dados de terceiros sem autorização.
+3. Para publicar, envie o conteúdo desta pasta (index.html na raiz) ao serviço de hospedagem estática escolhido. Não há backend, envio automático de formulário, processamento de pagamento nem banco de dados.
+4. O Brasa & Pão é um projeto fictício. O número de WhatsApp do restaurante demonstrativo permanece desativado.
+5. Revise preços, escopo, condições comerciais e contato antes de divulgar a clientes. Domínio, hospedagem paga, integrações e impostos podem gerar custos.
+6. O símbolo SVG é uma recriação simplificada, em código, inspirada na identidade aprovada. Montserrat é a fonte preferida, com fallback de sistema se não estiver instalada.
+7. Antes da publicação: substitua seudominio.com.br no sitemap e robots.txt, revise privacidade.html e configure o domínio, o favicon, o WhatsApp e os canais reais.
