@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Casa da Amendoeira · Arco de Sal Imóveis | Exemplo fictício</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#163c34;font:16px/1.48 system-ui,sans-serif}main,header,footer{width:min(1140px,92%);margin:auto}header,nav,.row,.brand,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:24px 0;border-bottom:1px solid #c7cec2}.brand{font:26px Georgia,serif;letter-spacing:-.7px;gap:9px}.brand small,.overline{display:block;font:700 11px/1.5 system-ui;letter-spacing:2px;text-transform:uppercase}.brand small{font-size:9px;letter-spacing:4px}.overline{color:#965027}
+button,a{font:600 14px system-ui;color:inherit;cursor:pointer;text-decoration:none}button{background:none;border:none;padding:0;min-height:44px}button:hover,a:hover{text-decoration:underline;text-underline-offset:4px}
+#share{padding:0 17px;border:1px solid #96aaa0;border-radius:24px}#share svg{vertical-align:middle;margin-right:7px}
+h1,h2,p,figure{margin:0}h1{font:normal clamp(34px,5vw,64px)/1.08 Georgia,serif;letter-spacing:-.045em;margin:9px 0 10px}.intro{padding:32px 0 23px}.intro p,article p{color:#40574e}.scene{position:relative;isolation:isolate;overflow:hidden;border-radius:15px;background:#233c34;aspect-ratio:1500/499;--pos:50%}
+.scene img,.scene input{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;object-position:54% center}
+.scene img{pointer-events:none}.scene img+img{clip-path:inset(0 0 0 var(--pos))}
+.scene input{margin:0;z-index:4;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.scene:focus-within{outline:3px solid #b26029;outline-offset:3px}
+.line{position:absolute;left:var(--pos);height:100%;width:2px;background:white;transform:translateX(-50%);box-shadow:0 0 6px #0005}
+.line b{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fffdf8;border-radius:50%;width:46px;height:46px;display:grid;place-items:center;box-shadow:0 2px 10px #0003}
+.label{position:absolute;top:14px;background:#112b25e6;color:#fff;font-size:12px;font-weight:600;border-radius:6px;padding:6px 10px;left:14px}.right{left:auto;right:14px}
+.row{margin:13px 0;flex-wrap:wrap;font-size:14px}nav{background:#e4e8df;padding:3px;gap:2px;border-radius:30px}nav button{padding:0 19px;border-radius:25px}nav [aria-pressed=true],.cta{background:#153e35;color:#fff}
+figcaption{font-size:14px;color:#694222;padding:11px 14px;text-align:center;border-radius:9px;background:#efe7d9;font-weight:600}
+section{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:29px 0}h2{font:normal 26px Georgia,serif;margin-bottom:7px}article p{font-size:15px}
+footer{flex-wrap:wrap;padding:24px 0 36px;border-top:1px solid #c7cec2}.cta{display:inline-block;padding:15px 20px;border-radius:28px}footer small{font-size:13px;display:block;margin-top:6px}#notice:not(:empty){padding-top:12px;font-size:14px}#url{width:100%;font-size:16px;padding:8px}
+@media(max-width:680px){
+header{padding:14px 0}.brand{font-size:21px}.brand svg{width:33px}.brand small{font-size:8px}.intro{padding:23px 0 17px}.intro p,article p{font-size:14px}.overline{font-size:10px;letter-spacing:1.3px}
+.scene:not(.wide){aspect-ratio:1.96}.label{top:9px;left:9px;padding:5px 7px;font-size:11px}.right{left:auto;right:9px}.line b{width:40px;height:40px}
+nav{width:100%}nav button{flex:1;font-size:13px;padding:0 4px}.row{justify-content:center;gap:7px;font-size:13px;margin:10px 0 14px}figcaption{font-size:13px;padding:10px}
+section{grid-template-columns:1fr;gap:18px;padding:22px 0}h2{font-size:23px}footer{padding-top:18px}.cta{text-align:center;width:100%}#share{padding:0 11px;font-size:13px}#share svg{margin-right:3px}
+}
+@media(min-width:681px){#fit{display:none}}
+</style></head>
+<body>
+<header><div class="brand"><svg width="42" height="45" viewBox="0 0 42 45" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 41V21a18 18 0 0136 0v20M10 41V21a11 11 0 0122 0v20M3 33q8-5 18 0t18 0M3 40q8-5 18 0t18 0"/><circle cx="21" cy="22" r="4" fill="#bd7239" stroke="none"/></svg><div>Arco de Sal<small>Imóveis</small></div></div>
+<button id="share"><svg width="16" height="18" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 14V2m-5 5 5-5 5 5M4 10H2v10h16V10h-2"/></svg>Compartilhar</button></header>
+<main>
+<div id="notice" role="status"></div><input id="url" aria-label="Link da apresentação" readonly hidden>
+<div class="intro"><span class="overline">Exemplo fictício · Estudo de fachada</span>
+<h1>Casa da Amendoeira</h1><p>Como ficaria a entrada com tons de areia, madeira e um jardim junto ao muro?</p></div>
+<figure>
+<div class="scene">
+<img src="assets/imobiliaria/fachada-antes.webp" alt="Cena original fictícia com muro manchado e portão verde">
+<img src="assets/imobiliaria/fachada-depois.webp" alt="Simulação com IA da mesma fachada com portão em tom de madeira e canteiro">
+<span class="label">Antes · fictício</span><span class="label right">Proposta · IA</span>
+<div class="line" aria-hidden="true"><b><svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 4l-6 6 6 6m8-12 6 6-6 6"/></svg></b></div>
+<input type="range" min="0" max="100" value="50" aria-label="Comparar cena original fictícia com proposta de fachada" aria-describedby="hint">
+</div>
+<div class="row"><nav aria-label="Visualização"><button data-split="100">Antes</button><button data-split="50">Comparar</button><button data-split="0">Proposta</button></nav><span id="hint">Arraste a barra</span><button id="fit" aria-pressed="false">Ver foto inteira</button></div>
+<figcaption>Simulação com IA • obra não executada • não é projeto de obra</figcaption>
+</figure>
+<section>
+<article><h2>O que mudou</h2><p>O muro ganhou pintura em tom de areia. O portão verde deu lugar a um acabamento amadeirado. Um canteiro baixo e uma arandela completam a entrada.</p></article>
+<article><h2>O que ficou</h2><p>A proposta mantém a vista da rua, a árvore na calçada, o desenho do telhado e a posição da porta, da janela e da garagem.</p></article>
+</section>
+</main>
+<footer><div><strong>Studio IA · Croissanluções</strong><small>Imobiliária e imóvel fictícios. As duas cenas foram criadas com IA.</small><small>O simulador estima a imagem avulsa. A apresentação com link é orçada à parte.</small></div>
+<a class="cta" href="index.html?plano=imobiliaria&amp;servico=fachada&amp;modalidade=avulso&amp;referencia=fachada#orcamento">Quero uma simulação assim ↗</a></footer>
+<script>
+const scene=document.querySelector('.scene'),range=scene.querySelector('input'),buttons=document.querySelectorAll('[data-split]');
+function split(value){
+ const n=Number(value);
+ range.value=n;scene.style.setProperty('--pos',n+'%');
+ range.setAttribute('aria-valuetext',n+'% antes, '+(100-n)+'% proposta');
+ scene.querySelector('.line').hidden=n===0||n===100;
+ scene.querySelector('.label').hidden=n<32;
+ scene.querySelector('.right').hidden=n>68;
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.split===n)));
+}
+range.oninput=()=>split(range.value);buttons.forEach(b=>b.onclick=()=>split(b.dataset.split));split(50);
+const fit=document.querySelector('#fit');
+fit.onclick=()=>{const wide=scene.classList.toggle('wide');fit.textContent=wide?'Ver de perto':'Ver foto inteira';fit.setAttribute('aria-pressed',String(wide))};
+const share=document.querySelector('#share'),notice=document.querySelector('#notice'),urlField=document.querySelector('#url');
+const online=['https:','http:'].includes(location.protocol);
+if(!online){share.textContent='Prévia privada';share.disabled=true;share.style.cursor='default';share.style.opacity='1'}
+share.onclick=async()=>{
+ if(!online)return;
+ const url=new URL(location.pathname,location.origin).href;
+ if(navigator.share){try{await navigator.share({url,title:document.title});return}catch(e){if(e.name==='AbortError')return}}
+ try{await navigator.clipboard.writeText(url);notice.textContent='Link da apresentação copiado.'}
+ catch{urlField.hidden=false;urlField.value=url;urlField.select();notice.textContent='Copie o link abaixo para compartilhar.'}
+};
+</script></body></html>
